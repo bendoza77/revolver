@@ -1,0 +1,10 @@
+# Legacy URL redirects (301)
+/home               /                           301
+/index.html         /                           301
+/services/social         /services/social-media       301
+/services/content        /services/content-marketing  301
+/services/ads            /services/digital-ads        301
+/services/audio-services /services/audio              301
+
+# SPA fallback — must be LAST
+/*  /index.html  200

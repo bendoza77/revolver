@@ -1,0 +1,35 @@
+# REVOLVER Agency — robots.txt
+User-agent: *
+Allow: /
+
+# Block admin & API
+Disallow: /revolver-studio
+Disallow: /revolver-studio/
+Disallow: /api/
+Disallow: /_/
+
+# Block faceted/filter URLs and tracking params
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+Disallow: /*?*utm_
+Disallow: /*?*fbclid
+Disallow: /*?*gclid
+
+# AI bot policy — allow indexing bots, block scrapers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://revolver.ge/sitemap.xml
+Host: revolver.ge
